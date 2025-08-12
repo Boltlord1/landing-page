@@ -4,73 +4,79 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Landing Page</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="header">
-        <div class="logo">
+        <div class="header-logo">
             Header Logo
         </div>
-        <div class="header-links">
-            <ul>
-                <li>link one</li>
-                <li>link two</li>
-                <li>link three</li>
-            </ul>
+        <ul class="header-links">
+            <li><a href="#">link one</a></li>
+            <li><a href="#">link one</a></li>
+            <li><a href="#">link one</a></li>
+        </ul>
         </div>
     </div>
-    <div class="intro">
-        <div class="intro-text">
-            <div class="main">
+    <div class="hero">
+        <div class="hero-text">
+            <div class="hero-main">
                 This website is awesome
             </div>
-            <div class="intro-sub">
-                <p>this website has some subtext that goes here under the main title.
+            <div class="hero-sub">
+                <p>This website has some subtext that goes here under the main title.
                 It's a smaller font and the color is lower contrast</p>
             </div>
-            <button>Sign up</button>
+            <button class="hero-button">Sign up</button>
         </div>
-        <div class="intro-image">
-            <img src="" alt="placeholder-text">
-        </div>
+        <img src="" alt="placeholder-text" class="hero-image">
     </div>
     <div class="info">
-        <div class="info-main">
-
-        </div>
+        <div class="info-header">Some random information</div>
         <div class="info-container">
-            <div class="info-image">
-                <img src="" alt="placeholder-text">
+            <div class="info-section">
+                <div class="info-image">
+                    <img src="" alt="placeholder-text" class="info-img">
+                </div>
                 <div class="info-sub">subtext under the image</div>
             </div>
-            <div class="info-image">
-                <img src="" alt="placeholder-text">
+            <div class="info-section">
+                <div class="info-image">
+                    <img src="" alt="placeholder-text" class="info-img">
+                </div>
                 <div class="info-sub">subtext under the image</div>
             </div>
-            <div class="info-image">
-                <img src="" alt="placeholder-text">
+            <div class="info-section">
+                <div class="info-image">
+                    <img src="" alt="placeholder-text" class="info-img">
+                </div>
                 <div class="info-sub">subtext under the image</div>
             </div>
-            <div class="info-image">
-                <img src="" alt="placeholder-text">
+            <div class="info-section">
+                <div class="info-image">
+                    <img src="" alt="placeholder-text" class="info-img">
+                </div>
                 <div class="info-sub">subtext under the image</div>
             </div>
         </div>
     </div>
     <div class="quote">
         <div class="quote-content">
-            this is a quote
+            "this is an inspiring quote, or a testimonial from a customer.
+            Maybe it's just filling up space, or maybe people will actually read it.
+            Who knows? All I know is that it looks nice"
         </div>
-        <div class="quotee">
-            - quotee
-        </div>
+        <div class="quotee">- Thor, God of Thunder</div>
     </div>
     <div class="ad">
         <div class="ad-call">
             <div class="call-main">Sign up now!</div>
             <div class="call-sub">You can do that by clicking the button</div>
         </div>
-        <button>Sign up</button>
+        <button class="ad-button">Sign up</button>
     </div>
     <div class="footer">Copyright © Boltlord 2025</div>
 </body>
